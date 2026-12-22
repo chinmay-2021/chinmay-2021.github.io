@@ -1,31 +1,27 @@
-# Chinmay Tapkire — Azure Infrastructure Portfolio
+# Chinmay Tapkire — Azure Infrastructure Engineer Portfolio
 
-A responsive, dark-themed, static portfolio website built with HTML, CSS and a small amount of JavaScript. It is designed for free hosting on GitHub Pages.
+A responsive static portfolio built with HTML, CSS and JavaScript for GitHub Pages.
 
-## Files
-- `index.html` — page content and sections
-- `styles.css` — layout, responsive styling and visual design
-- `script.js` — mobile navigation
+## Publish with GitHub Pages
+
+1. Keep the repository name `chinmay-2021.github.io`.
+2. Copy the contents of this folder into the repository root (replace the existing `index.html`, `styles.css`, `script.js` and `README.md`).
+3. Commit and push the changes to the `main` branch.
+4. In GitHub, open **Settings → Pages** and select **Deploy from a branch**, branch `main`, folder `/(root)`.
+5. Visit `https://chinmay-2021.github.io` after deployment completes.
 
 ## Before publishing
-1. Create a GitHub account at https://github.com/.
-2. Choose a GitHub username. Your free website address will be `https://USERNAME.github.io`.
-3. Create a **public** repository named exactly `USERNAME.github.io` (replace USERNAME with your actual username).
-4. Upload the three website files from this folder to the repository root.
-5. In the repository, open **Settings → Pages**.
-6. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-7. Wait for GitHub Pages to publish the site. Open `https://USERNAME.github.io`.
 
-## Personalize before publishing
-- Check the experience, scale metrics, certifications and awards. Keep only claims you can confidently explain in an interview.
-- The four project cards are suggested lab projects, not completed-project claims. Build each lab, add its README and screenshots, then replace the generic GitHub links with the exact repository URLs.
-- Add your actual GitHub profile URL.
-- Add a professional email address if you want a visible email contact link.
-- Add a resume PDF only if you are comfortable making it publicly accessible. Do not upload confidential or personal documents.
-- Remove any client, employer or internal information. Use sanitized personal lab examples only.
+- Review all experience figures and claims for accuracy.
+- The four project cards are explicitly labelled **Personal Lab Idea**. They are suggested build ideas, not completed projects or production work. Keep this label until you have actually implemented each lab; then replace the description with your real implementation, architecture and repository link.
+- Do not add employer/client names beyond what you are authorized to disclose, internal architecture, IP addresses, server names, screenshots, credentials, access tokens or proprietary scripts.
+- Certifications are listed as AZ-104, AZ-900, DP-900 and AI-900; verify that each is current and completed before publishing.
+- No phone number, personal email or home address is included. LinkedIn and GitHub profile links are public profile links.
 
-## Free hosting notes
-GitHub Pages can host this static site for free from a public repository on GitHub Free. A custom domain is optional and usually costs money; the default `USERNAME.github.io` address is free. No backend or database is required for this portfolio.
+## Local preview
 
-## Editing
-You can edit the files in Visual Studio Code or directly in GitHub. After committing changes to the `main` branch, GitHub Pages republishes the site automatically.
+Open `index.html` in a browser, or use the VS Code Live Server extension.
+
+## Tech
+
+HTML5 · CSS3 · Vanilla JavaScript · Google Fonts (with system fallbacks)
